@@ -11,6 +11,9 @@ A curated collection of papers on agentic search — retrieval systems, benchmar
 
 ## Retrieval
 
+- **Beyond Ranking: Are Decision Models Calibrated Relevance Scorers?**, Nov 2026, [arxiv](https://arxiv.org/abs/2611.11480)
+  Tests whether decision models such as Jev, which return a probability per relevance level directly instead of token likelihoods, really give calibrated relevance scores. Reproducing the FLAN-UL2 setting of "Beyond Yes and No" on eight BEIR collections, Jev and the 27B pplx-decider rerank better on average than FLAN-UL2 and three cross-encoders, but Jev is overconfident (only 66% of DL21 pairs scored above 0.9 are relevant). A two-parameter calibration fit on DL19 transfers to DL21 and gives Jev the lowest Brier score, and with calibrated probabilities a per-query expected-F1 cut-off beats a fixed top-10 cut and matches a threshold tuned on DL19.
+
 - **Octen-WebGR: Scaling Generative Retrieval to 200 Million Web Pages**, Oct 2026, [arxiv](https://arxiv.org/abs/2610.35256) · [code](https://huggingface.co/Octen/Octen-WebGR-4B)
   A generative retrieval framework for navigational web search that stores 201M web pages in a 4B-parameter language model's weights: given a query, the model generates a two-token semantic identifier, constrained to a table of real URLs. On a month of real navigational traffic it reaches 59.6% top-1 accuracy, compared with 46.5% for a click-enhanced dense retriever and up to 37.5% for frontier LLMs answering from memory, which cost at least 40x more per query. It runs on a single GPU in about 10 GB of memory, versus 412 GB for exact dense retrieval. Generative retrieval is strongest on new phrasings for pages with substantial interaction history, while embeddings do better on rarely visited pages, so the two complement each other. Scaling experiments up to 32M URLs suggest the required model size grows sublinearly with index size, and that page exposure limits retrieval more than model capacity does.
 
