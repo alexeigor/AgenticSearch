@@ -92,6 +92,9 @@ A curated collection of papers on agentic search — retrieval systems, benchmar
 - **NEEDLE: The Benchmark Your Search Engine Can't Memorize**, Aug 2026, [Keenable](https://keenable.ai/blog/needle-the-benchmark-your-search-engine-can-t-memorize) · [code](https://github.com/keenableai/needle)
   A live, open-source benchmark comparing search engines on agent-style query patterns rather than human search behavior, covering News, Finance, Scholar, AgenticRare (obscure entities), and Legal categories. Query sets are continuously refreshed from real agent search logs and live sources like RSS feeds and Google Trends (hourly for News, daily for the rest) to prevent overfitting and memorization, with runs executed in public GitHub Actions and results published to a Hugging Face dataset.
 
+- **Agentic Search in the Wild: Intents and Trajectory Dynamics from 14M+ Real Search Requests**, Jan 2026, [arxiv](https://arxiv.org/abs/2601.17617)
+  A large-scale log analysis of 14.44M search requests in 3.97M sessions issued by external agentic clients to the open DeepResearchGym search API, with LLM-annotated session intents and step-wise query-reformulation labels, plus a new metric, Context-driven Term Adoption Rate (CTAR), which measures how often new query terms can be traced to previously retrieved evidence. Over 90% of multi-turn sessions take at most ten steps and 89% of inter-step gaps are under a minute; fact-seeking sessions grow increasingly repetitive while reasoning-oriented ones keep exploring, and on average 54% of newly introduced query terms appear in the accumulated evidence. The authors suggest repetition-aware stopping, intent-adaptive retrieval budgets, and cross-step context tracking, and release the anonymized logs on Hugging Face (SIGIR 2026).
+
 ## Contributing
 
 Add new papers under the relevant topic section (create a new `##` section if none fits) using the format:
