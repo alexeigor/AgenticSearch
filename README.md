@@ -46,6 +46,9 @@ A curated collection of papers on agentic search — retrieval systems, benchmar
 
 ## Search Agents
 
+- **How Web Time Travel Helps Post-Train Models in Forecasting**, Dec 2026, [Latent Space](https://latent.space/p/time-travel/)
+  Surveys "point-in-time" web search APIs that only return pages that existed before a given date cutoff, so an agent can answer a time-bound question as if it were asked in the past and a grader can score its answer against what actually happened, producing reward signals for post-training forecasting agents. Covers Parallel's Lookback ($1 per 1K requests), Perplexity's Time Machine ($5 per 1K requests), Exa's Snapshot, and Epochal's Time Portal, and cites Perplexity's result that a model trained with Time Machine beat one trained with live search on held-out Polymarket questions, plus Mantic and Thinking Machines' forecasting agent post-trained on point-in-time data.
+
 - **SearchJev: A Fast and Calibrated System-1 Model for Search Agents**, Oct 2026, [arxiv](https://arxiv.org/abs/2610.05107)
   A fast "System-1" model that makes a search agent's short decisions (relevance, evidence sufficiency, search actions) by directly scoring the allowed options instead of generating text, and passes uncertain cases to a slower "System-2" model that handles planning, query generation, and answer writing. Trained with Soft-Label Learning for Calibrated Decisions (SLCD) and evaluated on the new SearchDecision-Bench, which covers six decision types, it makes decisions 5.2-5.3x faster than same-size Qwen3.5 generative models and cuts calibration error by 41-74%; on BrowseComp-Plus the combined agent's search is 3.7-4.7x faster and answer accuracy rises from 45% to up to 54%.
 
