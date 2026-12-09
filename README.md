@@ -8,6 +8,7 @@ A curated collection of papers on agentic search — retrieval systems, benchmar
 - [Search Agents](#search-agents)
 - [Deep Research](#deep-research)
 - [Evaluation Agentic Search](#evaluation-agentic-search)
+- [Related Companies](#related-companies)
 
 ## Retrieval
 
@@ -98,6 +99,38 @@ A curated collection of papers on agentic search — retrieval systems, benchmar
 - **Agentic Search in the Wild: Intents and Trajectory Dynamics from 14M+ Real Search Requests**, Jan 2026, [arxiv](https://arxiv.org/abs/2601.17617)
   A large-scale log analysis of 14.44M search requests in 3.97M sessions issued by external agentic clients to the open DeepResearchGym search API, with LLM-annotated session intents and step-wise query-reformulation labels, plus a new metric, Context-driven Term Adoption Rate (CTAR), which measures how often new query terms can be traced to previously retrieved evidence. Over 90% of multi-turn sessions take at most ten steps and 89% of inter-step gaps are under a minute; fact-seeking sessions grow increasingly repetitive while reasoning-oriented ones keep exploring, and on average 54% of newly introduced query terms appear in the accumulated evidence. The authors suggest repetition-aware stopping, intent-adaptive retrieval budgets, and cross-step context tracking, and release the anonymized logs on Hugging Face (SIGIR 2026).
 
+## Related Companies
+
+- **Brave**, [Brave Search API](https://brave.com/search/api/)
+  Search API backed by Brave's own independent web index, commonly used as a web search tool for LLM agents.
+
+- **Chroma**, [trychroma.com](https://www.trychroma.com)
+  Open-source vector database for AI applications; also trains search agents (Context-1).
+
+- **Exa**, [exa.ai](https://exa.ai)
+  Neural web search engine and API built for AI, with point-in-time search (Snapshot) and research on how search quality affects RL.
+
+- **Jina AI**, [jina.ai](https://jina.ai)
+  Embedding, reranker, and web-reading (Reader) models and APIs for search and RAG pipelines.
+
+- **Keenable**, [keenable.ai](https://keenable.ai)
+  Web search for AI agents; maintains the live NEEDLE search benchmark.
+
+- **Parallel**, [parallel.ai](https://parallel.ai)
+  Web search and research APIs designed for AI agents, including point-in-time search (Lookback).
+
+- **Perplexity**, [perplexity.ai](https://www.perplexity.ai)
+  AI answer engine that also offers Search and Context APIs, including point-in-time search (Time Machine).
+
+- **SID**, [sid.ai](https://www.sid.ai)
+  Builds retrieval models trained with RL for test-time search (SID-1).
+
+- **Tavily**, [tavily.com](https://www.tavily.com)
+  Search, extract, and crawl APIs designed for LLM agents and RAG.
+
+- **turbopuffer**, [turbopuffer.com](https://turbopuffer.com)
+  Serverless vector and full-text search engine built on object storage.
+
 ## Contributing
 
 Add new papers under the relevant topic section (create a new `##` section if none fits) using the format:
@@ -112,3 +145,10 @@ If the paper has a public code/implementation repo, include a `[code](link)` lin
 Within each section, entries are sorted by date descending (newest first).
 
 Update the Table of Contents if you add a new section.
+
+The Related Companies section uses a different format, sorted alphabetically:
+
+```
+- **Company**, [site-label](link)
+  A one-sentence description of what they build for agentic search.
+```
