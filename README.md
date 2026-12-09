@@ -122,9 +122,6 @@ A curated collection of papers on agentic search — retrieval systems, benchmar
 - **Tavily**, [tavily.com](https://www.tavily.com)
   Search, extract, and crawl APIs designed for LLM agents and RAG.
 
-- **turbopuffer**, [turbopuffer.com](https://turbopuffer.com)
-  Serverless vector and full-text search engine built on object storage.
-
 ## Contributing
 
 Add new papers under the relevant topic section (create a new `##` section if none fits) using the format:
