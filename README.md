@@ -104,14 +104,8 @@ A curated collection of papers on agentic search — retrieval systems, benchmar
 - **Brave**, [Brave Search API](https://brave.com/search/api/)
   Search API backed by Brave's own independent web index, commonly used as a web search tool for LLM agents.
 
-- **Chroma**, [trychroma.com](https://www.trychroma.com)
-  Open-source vector database for AI applications; also trains search agents (Context-1).
-
 - **Exa**, [exa.ai](https://exa.ai)
   Neural web search engine and API built for AI, with point-in-time search (Snapshot) and research on how search quality affects RL.
-
-- **Jina AI**, [jina.ai](https://jina.ai)
-  Embedding, reranker, and web-reading (Reader) models and APIs for search and RAG pipelines.
 
 - **Keenable**, [keenable.ai](https://keenable.ai)
   Web search for AI agents; maintains the live NEEDLE search benchmark.
