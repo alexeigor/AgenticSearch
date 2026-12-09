@@ -104,11 +104,26 @@ A curated collection of papers on agentic search — retrieval systems, benchmar
 - **Brave**, [Brave Search API](https://brave.com/search/api/)
   Search API backed by Brave's own independent web index, commonly used as a web search tool for LLM agents.
 
+- **Ceramic.ai**, [ceramic.ai](https://www.ceramic.ai/)
+  Web search API built for LLMs and AI agents, priced per query over an index it says holds 40B+ pages.
+
+- **Entire**, [entire.com](https://entire.com/)
+  Git forge for agent-human collaboration whose Agentic Search queries code, commits, and agent sessions in one search.
+
+- **Epochal**, [epochal.com](https://epochal.com/)
+  Builds Time Portal, a point-in-time web environment (search, fetch, and sandbox APIs) that lets forecasting agents see the web as it existed at a past date.
+
 - **Exa**, [exa.ai](https://exa.ai)
   Neural web search engine and API built for AI, with point-in-time search (Snapshot) and research on how search quality affects RL.
 
 - **Keenable**, [keenable.ai](https://keenable.ai)
   Web search for AI agents; maintains the live NEEDLE search benchmark.
+
+- **Linkup**, [linkup.so](https://www.linkup.so/)
+  Web search API for AI agents with Search, Fetch, and Research endpoints that return raw context, sourced answers, or structured output.
+
+- **Octen**, [octen.ai](https://octen.ai/)
+  Search infrastructure for AI, including real-time web search APIs, embedding models, extraction, and deep-research products.
 
 - **Parallel**, [parallel.ai](https://parallel.ai)
   Web search and research APIs designed for AI agents, including point-in-time search (Lookback).
